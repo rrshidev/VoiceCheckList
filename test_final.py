@@ -32,7 +32,6 @@ async def test_bot_functionality():
     
     print("\n🎉 Все тесты пройдены успешно!")
     print("\n📱 Бот готов к использованию!")
-    print("🔑 Токен бота: 8710677832:AAGzmJNhZ2v0ogVSfB6aQWOTuVvdAJAQbLo")
     print("🤖 Найдите бота в Telegram и отправьте команду /start")
 
 if __name__ == "__main__":
