@@ -15,7 +15,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Копируем код бота
-COPY bot.py stt.py database.py download_model.py ./
+COPY bot_simple.py stt.py database.py download_model.py ./
 
 # Создаем папку для моделей
 RUN mkdir -p models
@@ -30,4 +30,4 @@ COPY .env.example .env
 RUN mkdir -p data
 
 # Команда запуска
-CMD ["python", "bot.py"]
+CMD ["python", "bot_simple.py"]
